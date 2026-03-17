@@ -1,0 +1,34 @@
+[
+  {
+    "inputs": [],
+    "name": "getPricesInWei",
+    "outputs": [
+      { "internalType": "uint256", "name": "perL2Tx", "type": "uint256" },
+      { "internalType": "uint256", "name": "perL1CalldataUnit", "type": "uint256" },
+      { "internalType": "uint256", "name": "perStorageUnit", "type": "uint256" },
+      { "internalType": "uint256", "name": "perArbGasBase", "type": "uint256" },
+      { "internalType": "uint256", "name": "perArbGasCongestion", "type": "uint256" },
+      { "internalType": "uint256", "name": "perArbGasTotal", "type": "uint256" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "getL1BaseFeeEstimate",
+    "outputs": [
+      { "internalType": "uint256", "name": "", "type": "uint256" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "getMinimumGasPrice",
+    "outputs": [
+      { "internalType": "uint256", "name": "", "type": "uint256" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+]
