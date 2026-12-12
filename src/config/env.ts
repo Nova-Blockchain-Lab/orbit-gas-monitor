@@ -4,7 +4,7 @@ import { z } from "zod";
 config();
 
 const EnvSchema = z.object({
-  L3_RPC: z.url().default("https://testnet.novaims.unl.pt/"),
+  L3_RPC: z.url().default("https://wattswap.novaims.unl.pt/"),
   L2_RPC: z.url().default("https://sepolia-rollup.arbitrum.io/rpc"),
   POLL_CRON: z.string().default("*/5 * * * *"),
 });
